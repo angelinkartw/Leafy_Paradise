@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern User Profile</title>
+    <link rel="stylesheet" href="style/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Fredoka:wght@300..700&family=Itim&family=Lilita+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Varela+Round&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      header {
+        font-family: "Amatic SC";
+        font-size: 60px;
+        width: 100%;
+        padding: 10px;
+        background-color: #478c5c; /* Warna latar belakang header */
+        text-align: center;
+        position: relative;
+        z-index: 2; /* Pastikan header berada di atas SVG */
+      }
+
+      body {
+        margin-top: 50px;
+        margin-bottom: 0 auto;
+        font-family: "Comic Neue";
+        font-size: 20px;
+        background: radial-gradient(ellipse at center, white, #cdd193, #478c5c);
+      }
+
+      .header img {
+        margin-top: 10px;
+        width: 70px;
+      }
+
+      .header h1 {
+        font-size: 70px;
+        float: right;
+      }
+
+      svg {
+        position: absolute;
+        margin-left: -20px;
+        width: 101.3%;
+        height: auto;
+        margin-top: -165px;
+        margin-left: -20px;
+        z-index: 1; /* Memastikan SVG di belakang konten */
+      }
+
+      .profile-card {
+        margin-top: 0;
+        display: block;
+        width: 400px;
+        height: 500px;
+        background: #478c5c;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        margin: 50px auto;
+      }
+
+      .avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: white;
+        margin: 0 auto;
+        margin-bottom: 10px;
+      }
+
+      .avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .profile-card h2 {
+        font-size: 24px;
+        color: white;
+        margin-top: 10px;
+      }
+
+      .profile-card .status {
+        font-size: 14px;
+        color: white;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+
+      .stats {
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 20px;
+      }
+
+      .stats div {
+        text-align: center;
+        color: white;
+      }
+
+      .stats div p {
+        font-size: 18px;
+        color: white;
+        margin-top: 5px;
+      }
+
+      .menu {
+        list-style-type: none;
+        margin: 20px 0;
+        display: flex;
+        justify-content: space-around;
+      }
+
+      .menu li {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .menu li:hover {
+        background-color: white;
+      }
+
+      .menu li img {
+        width: 24px;
+        height: 24px;
+        margin-right: 15px;
+      }
+
+      .material-symbols-outlined {
+        color: white;
+        font-size: 24px;
+      }
+
+      .icon-text {
+        font-size: 18px;
+        margin-left: 10px;
+        color: white;
+      }
+
+      .pro-btn {
+        display: inline-block;
+        background-color: white;
+        color: #013a20;
+        padding: 12px 20px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: bold;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <img src="images/logo.png" alt="Leaf Logo" />
+        <h1>Leafy Profile</h1>
+      </div>
+    </header>
+    <svg
+      version="1.1"
+      id="Layer_1"
+      xmlns="http://www.w3.org/2000/svg"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      x="0px"
+      y="0px"
+      viewBox="0 0 1920 1080"
+      style="enable-background: new 0 0 1920 1080"
+      xml:space="preserve"
+    >
+      <image
+        style="overflow: visible"
+        width="4160"
+        height="2336"
+        xlink:href="../../../Website Edukasi Tumbuhan Unik/images/daun.png"
+        transform="matrix(0.4622 0 0 0.4622 -3 -129)"
+      ></image>
+    </svg>
+    <div class="profile-card">
+      <div class="avatar">
+        <img src="images/maskot.png" alt="User Profile Picture" />
+      </div>
+      <h2>Zuzu</h2>
+      <p class="status">Pengguna</p>
+
+      <div class="stats">
+        <div>
+          <p>32</p>
+          <span>Following</span>
+        </div>
+        <div>
+          <p>102</p>
+          <span>Likes</span>
+        </div>
+        <div>
+          <p>30</p>
+          <span>Collections</span>
+        </div>
+      </div>
+
+      <ul class="menu">
+        <li>
+          <span class="material-symbols-outlined">notifications</span>
+          <span class="icon-text">Notifications</span>
+        </li>
+        <li>
+          <span class="material-symbols-outlined">download</span>
+          <span class="icon-text">Download</span>
+        </li>
+        <li>
+          <span class="material-symbols-outlined">settings</span>
+          <span class="icon-text"> Settings</span>
+        </li>
+        <li>
+          <span class="material-symbols-outlined">accessibility</span>
+          <span class="icon-text">accessibility</span>
+        </li>
+      </ul>
+
+      <a href="#" class="pro-btn">Edit Profile</a>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leafy Paradise</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="stylesheet" href="style/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Fredoka:wght@300..700&family=Itim&family=Lilita+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Varela+Round&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Comic Neue";
+        background-color: #013a20;
+        color: #013a20;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Styling untuk header */
+ /* Styling untuk header */
+ header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #013a20;
+  color: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo span {
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  margin-top: 20px;
+}
+
+.logo img {
+  width: 80px;
+  height: 80px;
+  margin-right: 20px;
+  margin-top: 50px;
+}
+
+.navbar {
+  background-color: #013a20;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar .nav-list .material-symbols-outlined {
+  font-size: 40px;
+  margin-top: 35px;
+}
+
+.nav-list li {
+  margin: 0 20px;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  color: white;
+  font-size: 50px;
+}
+
+.nav-list li:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+.user-options {
+  display: flex;
+  gap: 20px;
+}
+
+.user-options a {
+  text-decoration: none;
+  color: white;
+  font-size: 24px;
+}
+
+.user-options .material-symbols-outlined {
+  font-size: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.user-options .material-symbols-outlined:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+      .container {
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 50px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .plant-section {
+        border: 3px solid #013a20;
+        border-radius: 15px;
+        padding: 20px;
+        background-color: white;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+
+      .plant-section:hover {
+        transform: scale(1.05);
+      }
+
+      .plant-title {
+        font-size: 1.5rem;
+        color: #013a20;
+        display: block;
+        text-align: center;
+        align-items: center;
+        gap: 10px;
+        font-family: "Comic Neue";
+      }
+
+      .plant-title img {
+        width: 200px;
+        display: block;
+        justify-content: center;
+        border-radius: 20px;
+        margin-bottom: 10px;
+        margin: 0 auto;
+      }
+
+      .fun-fact {
+        color: #013a20;
+        margin: 10px 0;
+      }
+
+      .care-tips {
+        margin-top: 10px;
+        background-color: #013a20;
+        padding: 10px;
+        border-radius: 10px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .care-tips:hover {
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="images/logo.png" alt="Leafy Paradise" />
+        <span>Leafy Paradise</span>
+        </div>
+
+      <nav class="navbar">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">
+                <span class="material-symbols-outlined">home</span>
+              </a>
+            </li>
+            
+            <li>
+              <a href="kategori.html">
+                <span class="material-symbols-outlined">potted_plant</span>
+              </a>
+            </li>
+            <li>
+              <a href="ciri.html"
+                ><span class="material-symbols-outlined"
+                  >tips_and_updates</span
+                ></a
+              >
+            </li>
+            <li>
+              <a href="profile.html"
+                ><span class="material-symbols-outlined">person</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- login logout -->
+      <div class="user-options">
+        <a href="#"><span class="material-symbols-outlined">login</span></a>
+        <a href="#"><span class="material-symbols-outlined">logout</span></a>
+      </div>
+    </header>
+
+    <!-- Header dengan gambar logo -->
+    <div class="header">
+      <img src="images/logo.png" alt="Leaf Logo" />
+      Leafy Fun & care
+    </div>
+
+    <div class="container">
+      <!-- Bagian Jahe -->
+      <div class="plant-section">
+        <h2 class="plant-title">
+          <img src="images/jahe.jpg" alt="Jahe" />
+          Jahe
+        </h2>
+        <p class="fun-fact">
+          <strong>Fun Fact:</strong> Jahe pernah menjadi salah satu komoditas yang sangat mahal! Pada abad ke-14, harganya setara dengan seekor domba loh! 🌿🐑 </p>
+        <div class="care-tips">
+          <h3>Tips Merawat:</h3>
+          <ul>
+            <li>
+              Tanam Jahe pada awal musim penghujan, sekitar bulan September hingga Oktober, agar Jahe mendapatkan asupan air yang cukup. 🌧️🌱
+            </li>
+            <li>
+              Ganti bibit jahe jika ada tunas yang mati atau tumbuh tidak normal dalam 2-3 minggu setelah penanaman. 🌱
+            </li>
+            <li>
+              Berikan pupuk setelah tanaman berumur 1 bulan, dan lakukan pemupukan setiap 2 bulan sekali untuk mendukung pertumbuhannya. 🌱🌿
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bagian Lidah Buaya -->
+      <div class="plant-section">
+        <h2 class="plant-title">
+          <img src="images/sambiloto.jpg" alt="Sambiloto" />
+          Sambiloto
+        </h2>
+        <p class="fun-fact">
+          <strong>Fun Fact:</strong> Penelitian menunjukkan bahwa Sambiloto memiliki sifat antikanker loh! 🌿✨
+        </p>
+        <div class="care-tips">
+          <h3>Tips Merawat:</h3>
+          <ul>
+            <li>
+              Sebelum menanam bibit Sambiloto, rendam bibitnya selama 24 jam, lalu keringkan sebelum ditanam. 🌿💧
+            </li>
+            <li>Jarak tanam yang baik untuk Sambiloto disarankan 40 x 50 cm atau 30 x 40 cm agar tanaman tumbuh optimal. 🌱</li>
+            <li>Gunakan pupuk Urea, Kandang, SP-36, dan KCl untuk mendukung pertumbuhan Sambiloto yang sehat dan optimal. 🌿</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bagian Daun Jati Belanda -->
+      <div class="plant-section">
+        <h2 class="plant-title">
+          <img src="images/daun jati.jpg" alt="Daun Jati Belanda" />
+          Daun Jati Belanda
+        </h2>
+        <p class="fun-fact">
+          <strong>Fun Fact:</strong> Daun Jati Belanda dipercaya efektif untuk membantu menurunkan berat badan. 🍃
+        </p>
+        <div class="care-tips">
+          <h3>Tips Merawat:</h3>
+          <ul>
+            <li>Pilih lokasi yang mendapatkan sinar matahari penuh agar Jati Belanda tumbuh dengan baik. 🌞🌿</li>
+            <li>
+              Bersihkan lahan dari gulma dan tanaman lain, lalu buat lubang tanam dengan ukuran 50 x 50 x 50 cm untuk menanam Jati Belanda. 🌱
+            </li>
+            <li>
+              Siram pohon Jati Belanda secara teratur, terutama saat musim kemarau, tapi pastikan tidak disiram berlebihan. 💧🌳
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bagian Aloevera -->
+      <div class="plant-section">
+        <h2 class="plant-title">
+          <img src="images/aloe.jpg" alt="Aloevera" />
+          Aloevera
+        </h2>
+        <p class="fun-fact">
+          <strong>Fun Fact:</strong> Setelah berumur 4 tahun, tanaman Aloe Vera akan mulai berbunga! 🌸
+        </p>
+        <div class="care-tips">
+          <h3>Tips Merawat:</h3>
+          <ul>
+            <li>Siram Aloe Vera dengan cukup air, tapi pastikan tidak berlebihan agar akarnya tetap sehat. 💧🌿</li>
+            <li>
+              Gunakan pot yang cukup besar agar Aloe Vera dapat tumbuh dengan leluasa dan sehat. 🪴🌱
+            </li>
+            <li>Sebarkan kerikil atau koral di bagian tanah yang terbuka untuk membantu menjaga kelembapan dan mencegah gulma. 🌿🪨</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bagian Chamomile -->
+      <div class="plant-section">
+        <h2 class="plant-title">
+          <img src="images/chamomile.jpg" alt="Chamomile" />
+          Chamomile
+        </h2>
+        <p class="fun-fact">
+          <strong>Fun Fact:</strong> Kata "Chamomile" berasal dari bahasa Yunani,
+          yaitu "khamai" yang berarti "di tanah" dan "melon" yang berarti
+          "apel." Nama ini merujuk pada bunga yang tumbuh rendah dengan aroma
+          yang mirip apel. 🌼🍎
+        </p>
+        <div class="care-tips">
+          <h3>Tips Merawat:</h3>
+          <ul>
+            <li> Chamomile membutuhkan cahaya matahari penuh selama 6–8 jam sehari,
+              tapi tanaman ini juga dapat tumbuh dengan baik di tempat yang
+              sedikit teduh. 🌞🌿</li>
+            <li>
+              Jika ditanam di dalam ruangan, letakkan Chamomile di dekat jendela
+              yang mendapatkan sinar matahari langsung. 🌞
+            </li>
+            <li>Taburkan kerikil atau koral di area tanah yang terbuka untuk
+              membantu menjaga kelembapan dan mencegah pertumbuhan gulma. 🌱🪨</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bagian Green Tea -->
+      <div class="plant-section">
+        <h2 class="plant-title">
+          <img src="images/greenteea.jpg" alt="Greentea" />
+          Green Tea
+        </h2>
+        <p class="fun-fact">
+          <strong>Fun Fact:</strong>  Menyeruput Green Tea bisa membantu
+          mengurangi 'lupa' dan menjaga kesehatan otak kita! 🍵🧠
+        </p>
+        <div class="care-tips">
+          <h3>Tips Merawat:</h3>
+          <ul>
+            <li>
+              Tanam pohon Teh saat musim hujan untuk hasil yang lebih optimal.
+              🌧️🌱
+            </li>
+            <li>Siram tanaman teh setiap hari untuk memastikan tanah tetap lembap
+              dan tanaman tumbuh dengan baik. 💧🌿</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
